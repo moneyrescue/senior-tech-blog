@@ -1,0 +1,515 @@
+/* ============================================================
+   Tech Made Simple for Seniors — senior-friendly stylesheet
+   Design rules: large text (19px base), high contrast,
+   big tap targets, generous spacing, no clutter.
+   ============================================================ */
+
+:root {
+  --text: #1c1c1c;
+  --text-soft: #3d3d3d;
+  --bg: #ffffff;
+  --bg-warm: #fdf8f0;
+  --accent: #0b5d6b;        /* deep teal — links, headings accents */
+  --accent-dark: #07414c;
+  --accent-soft: #e6f2f4;
+  --warm: #b3541e;          /* warm terracotta — buttons, highlights */
+  --warm-dark: #8f4213;
+  --border: #c9c9c9;
+  --card-bg: #fdf8f0;
+  --focus: #b3541e;
+  --max-width: 780px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 19px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* ---------- Accessibility helpers ---------- */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent-dark);
+  color: #ffffff;
+  padding: 14px 22px;
+  font-size: 1rem;
+  font-weight: 700;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- Header & navigation ---------- */
+
+.site-header {
+  background: var(--bg-warm);
+  border-bottom: 3px solid var(--accent);
+  padding: 18px 20px 0;
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.site-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--accent-dark);
+}
+
+.site-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-tagline {
+  font-size: 1.05rem;
+  color: var(--text-soft);
+  margin: 4px 0 14px;
+}
+
+.main-nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.main-nav a {
+  display: inline-block;
+  padding: 14px 18px;            /* large tap target */
+  min-height: 48px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  text-decoration: none;
+  border-bottom: 4px solid transparent;
+}
+
+.main-nav a:hover {
+  background: var(--accent-soft);
+  border-bottom-color: var(--accent);
+}
+
+.main-nav a[aria-current="page"] {
+  border-bottom-color: var(--warm);
+  color: var(--warm-dark);
+}
+
+/* ---------- Layout ---------- */
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 28px 20px 48px;
+}
+
+.site-footer {
+  background: var(--bg-warm);
+  border-top: 3px solid var(--accent);
+  padding: 28px 20px 40px;
+  margin-top: 24px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  font-size: 0.95rem;
+  color: var(--text-soft);
+}
+
+.footer-inner a {
+  color: var(--accent-dark);
+  font-weight: 700;
+  padding: 6px 2px;
+  display: inline-block;
+}
+
+.footer-nav {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+}
+
+/* ---------- Typography ---------- */
+
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.25;
+  margin: 0 0 16px;
+  color: var(--accent-dark);
+}
+
+h2 {
+  font-size: 1.55rem;
+  line-height: 1.3;
+  margin: 38px 0 12px;
+  color: var(--accent-dark);
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin: 28px 0 10px;
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+ul, ol {
+  margin: 0 0 20px;
+  padding-left: 30px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--warm-dark);
+}
+
+strong {
+  color: var(--text);
+}
+
+.article-meta {
+  font-size: 0.95rem;
+  color: var(--text-soft);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--border);
+}
+
+.intro {
+  font-size: 1.12rem;
+}
+
+/* ---------- Callout boxes ---------- */
+
+.tip-box {
+  background: var(--accent-soft);
+  border-left: 6px solid var(--accent);
+  padding: 18px 22px;
+  margin: 26px 0;
+  border-radius: 0 10px 10px 0;
+}
+
+.tip-box p:last-child {
+  margin-bottom: 0;
+}
+
+.tip-box .tip-title {
+  font-weight: 800;
+  color: var(--accent-dark);
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+.warning-box {
+  background: #fdf0e4;
+  border-left: 6px solid var(--warm);
+  padding: 18px 22px;
+  margin: 26px 0;
+  border-radius: 0 10px 10px 0;
+}
+
+.warning-box p:last-child {
+  margin-bottom: 0;
+}
+
+.warning-box .tip-title {
+  font-weight: 800;
+  color: var(--warm-dark);
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+/* ---------- Product cards & comparison tables ---------- */
+
+.product-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin: 26px 0;
+}
+
+.product-card h3 {
+  margin-top: 0;
+}
+
+.product-card .best-for {
+  display: inline-block;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.product-card .price-line {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--warm-dark);
+  margin-bottom: 12px;
+}
+
+.product-card ul {
+  margin-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0 30px;
+  font-size: 0.98rem;
+}
+
+caption {
+  text-align: left;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--accent-dark);
+  padding-bottom: 10px;
+}
+
+th, td {
+  border: 2px solid var(--border);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--bg-warm);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- Article list (home page) ---------- */
+
+.article-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-list li {
+  margin: 0 0 22px;
+}
+
+.article-card {
+  display: block;
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 24px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.article-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.article-card .card-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--accent-dark);
+  display: block;
+  margin-bottom: 8px;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.article-card .card-desc {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-soft);
+}
+
+.article-card .card-tag {
+  display: inline-block;
+  background: var(--warm);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 3px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Buttons (large tap targets) ---------- */
+
+.btn {
+  display: inline-block;
+  background: var(--warm);
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding: 16px 30px;
+  min-height: 54px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 3px solid var(--warm-dark);
+  margin: 8px 0;
+}
+
+.btn:hover {
+  background: var(--warm-dark);
+  color: #ffffff;
+}
+
+/* ---------- Related articles ---------- */
+
+.related {
+  background: var(--accent-soft);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin: 40px 0 0;
+}
+
+.related h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.related ul {
+  margin-bottom: 0;
+}
+
+.related a {
+  display: inline-block;
+  padding: 6px 2px;
+  font-weight: 700;
+}
+
+/* ---------- Disclosure note ---------- */
+
+.disclosure-note {
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  background: var(--bg-warm);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 0 0 26px;
+}
+
+.disclosure-note p {
+  margin: 0;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 620px) {
+  html {
+    font-size: 18px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .site-title {
+    font-size: 1.55rem;
+  }
+
+  .main-nav a {
+    padding: 12px 12px;
+    font-size: 1rem;
+  }
+
+  main {
+    padding: 22px 16px 40px;
+  }
+
+  .product-card,
+  .article-card {
+    padding: 18px;
+  }
+}
+
+/* ---------- Print (seniors print articles!) ---------- */
+
+@media print {
+  .site-header,
+  .site-footer,
+  .related {
+    display: none;
+  }
+
+  body {
+    font-size: 14pt;
+  }
+
+  main {
+    max-width: none;
+  }
+}
