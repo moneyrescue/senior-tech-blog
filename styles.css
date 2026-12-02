@@ -513,3 +513,22 @@ tbody tr:nth-child(even) {
     max-width: none;
   }
 }
+
+/* Buy link button (affiliate) */
+.buy-link {
+  margin: 0.5rem 0 1rem;
+}
+.buy-link a {
+  display: inline-block;
+  background: var(--accent-dark);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.8rem 1.4rem;
+  border-radius: 10px;
+  min-height: 48px;
+}
+.buy-link a:hover,
+.buy-link a:focus {
+  text-decoration: underline;
+}
