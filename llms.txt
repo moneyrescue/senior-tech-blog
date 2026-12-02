@@ -1,0 +1,17 @@
+# Tech for Grandparents
+
+> Tech for Grandparents publishes plain-language technology guides for seniors and the adult children who help them. Every guide explains real products, real prices, and step-by-step setup in clear words with no jargon — covering medical alert systems, simple cell phones and tablets, scam protection, and video calling. Prices are checked regularly and stated honestly, including the fine print companies leave out of their ads.
+
+## Guides
+
+- [Best Medical Alert Systems for Seniors Living Alone](https://techforgrandparentsguide.com/articles/best-medical-alert-systems.html): Medical Guardian, Bay Alarm Medical, Life Alert, and Lively compared — monthly prices, equipment fees, fall detection, and contract terms in plain words.
+- [Best Cell Phones for Seniors: Big Buttons, Simple Menus](https://techforgrandparentsguide.com/articles/best-cell-phones-for-seniors.html): Jitterbug Flip2, Consumer Cellular IRIS Easy Flip, Snapfon, TCL, and RAZ compared, with real prices for the phone and the monthly plan.
+- [Best Tablets for Seniors: Big Screens, Simple Modes](https://techforgrandparentsguide.com/articles/best-tablets-for-seniors.html): Apple iPad, GrandPad, Samsung Galaxy Tab, and Amazon Fire HD 10 compared, with simple modes like Apple's Assistive Access explained.
+- [How to Set Up a Smartphone for Your Parent](https://techforgrandparentsguide.com/articles/set-up-smartphone-for-parent.html): 12 settings to change first — bigger text, simpler home screen, emergency contacts, scam-call blocking — for iPhone and Android, in about 30 minutes.
+- [How to Spot a Tech Support Scam (Before It Costs You)](https://techforgrandparentsguide.com/articles/spot-tech-support-scam.html): The red flags of phone, pop-up, email, and "grandchild in trouble" scams, the one sentence that stops scammers, and what to do if you already paid.
+- [How to Video Call Your Grandkids](https://techforgrandparentsguide.com/articles/video-call-grandkids.html): Step-by-step FaceTime, Zoom, and Google Meet instructions for first-timers, plus tips for clear sound and picture.
+
+## About
+
+- [About Tech for Grandparents](https://techforgrandparentsguide.com/about.html): Why the site exists, who it is written for, how the guides are written, and how the site makes money.
+- [Affiliate Disclosure](https://techforgrandparentsguide.com/disclosure.html): How affiliate links work on this site and why they never change what is recommended.
