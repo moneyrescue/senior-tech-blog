@@ -19,6 +19,7 @@ Every guide here is written in plain language, one step at a time. No jargon. No
 
 ## Start With These Guides
 
+- Safety at Home Smart Home for Aging in Place: Doorbells, Locks and Lights That Help Motion night lights first, then a Ring or Nest video doorbell and a keypad smart lock — real prices, monthly fees, and the setup order that works. (https://techforgrandparentsguide.com/articles/smart-home-for-aging-in-place.html)
 - For Adult Children How to Set Up Streaming TV for Your Parent Roku vs Fire TV with real prices, big-button and backlit remotes, free channels, live TV services, and how to cancel cable without surprise fees. (https://techforgrandparentsguide.com/articles/set-up-streaming-tv-for-parent.html)
 - Safety at Home Best Medical Alert Systems for Seniors Living Alone Medical Guardian, Bay Alarm Medical, Life Alert, and Lively compared — real monthly prices, equipment fees, fall detection, and the contract traps to avoid. (https://techforgrandparentsguide.com/articles/best-medical-alert-systems.html)
 - For Adult Children How to Set Up a Smartphone for Your Parent The 12 settings to change first: bigger text, simpler home screen, emergency contacts, scam-call blocking, and more. Takes about 30 minutes. (https://techforgrandparentsguide.com/articles/set-up-smartphone-for-parent.html)
@@ -1166,6 +1167,97 @@ Your Wi-Fi is probably struggling. Move closer to the router, or ask everyone el
 
 Yes — all three apps can put several people on one call. In FaceTime, tap the name at the top of the screen and choose "Add Person." In Zoom and Google Meet, everyone taps the same meeting link. On group calls, mute yourself when you are not talking.
 
+
+---
+
+# Smart Home for Aging in Place: Doorbells, Locks & Lights (2026) — Tech for Grandparents
+
+URL: https://techforgrandparentsguide.com/articles/smart-home-for-aging-in-place.html
+
+Smart Home for Aging in Place: Doorbells, Locks and Lights That Help 
+Updated December 2026 · Prices checked December 2026 — sales change often, so confirm before you buy. 
+A quick note: Some links on this page may earn us a small commission if you buy, at no extra cost to you. It never changes our recommendations. Read our full disclosure . 
+“Aging in place” means staying in your own home as you get older, instead of moving somewhere with care. A few well-chosen devices can make that easier: lights that come on by themselves at night, a doorbell that shows who is outside, and a lock that opens with a code instead of a key hunt. 
+Short answer: Start with plug-in motion night lights (about $20 for two) — no app, no Wi-Fi, works tonight. Next, a video doorbell: Ring Battery Doorbell (about $100 list, often far less on sale, plus about $5 a month if you want saved video) or Google Nest Doorbell (about $200, with a few hours of free video). Add a keypad smart lock last — Schlage Arrive (about $199) or Yale Assure Lock 2 with Wi-Fi (about $260) — and always buy the Wi-Fi model, not Bluetooth-only. One device at a time, practiced together, beats a house full of gadgets nobody trusts. 
+Ask first, install second. This is your parent’s home, not a project. Agree together on what each device does, who can see the doorbell video, and who gets a lock code. A device that feels like spying will be unplugged within the week — and honestly, it should be. 
+
+## Start Here: Lights for the Night Path 
+The most useful smart-home upgrade is also the cheapest, and it is barely “smart” at all. Plug-in motion night lights turn on when someone walks past and off again a minute or two later. Put them along the route your parent actually walks at night: bedroom door, hallway, bathroom. Best First Step 
+
+### GE Plug-In Motion Sensor Night Light (2-Pack) 
+Check the price on Amazon 
+About $20 for two · No app, no Wi-Fi, no batteries to charge 
+These plug into an outlet, sense motion across a hallway, and stay off in daylight. Nothing to learn, nothing to charge — exactly why they beat fancier options. They help your parent see the path; they are not a fall-prevention guarantee. 
+- Good: Works the first night; nothing to set up; nothing to forget to charge. 
+- Watch out: Needs a free outlet in the right place. If the hallway has none, look at rechargeable stick-on light bars instead — and put charging them on a calendar, or they will be dead when needed. 
+What about smart bulbs and switches? Philips Hue bulbs (from about $25 each, plus a Bridge at about $80) and Lutron Caseta wall dimmers (about $60–$65 each, plus a hub) can run whole rooms by schedule or motion. Know the trap: a smart bulb behind a switch that is off cannot respond to anything. If your parent flips switches out of habit, a smart switch survives real life better. It usually means wiring work, so budget for an electrician, and check first if the home is rented. 
+
+## See Who Is at the Door Without Getting Up 
+A video doorbell has a camera, microphone, and speaker. When someone rings, your parent’s phone shows who it is, and they can talk without opening the door — no rushed trip, no doorstep sales pitch, fewer of the scams in our tech support scam guide . With permission, the same app on your phone lets you check a delivery or unexpected caller from home. 
+Video doorbells compared (prices checked December 2026) 
+Doorbell About what it costs Monthly plan Best for 
+Ring Battery Doorbell 2K About $100 list; about $40 in late-November 2026 sales About $5/month for saved video on one doorbell Most families — cheapest way in 
+Google Nest Doorbell (battery or wired) About $200 list for either model A few hours free; about $10/month for 30 days Google Home households; no-plan start Best Value 
+
+### Ring Battery Doorbell 2K 
+Check the price on Amazon 
+About $100 list, often on sale · Ring Protect Solo about $5/month or $50/year 
+No wiring needed — it runs on a rechargeable battery, suiting renters and older homes. Without a plan you get live view and alerts, but cannot review saved video; for most families Solo at about $5 a month is the point. Decide now whose job recharging is — the app warns before it runs out. Best Without a Plan 
+
+### Google Nest Doorbell 
+Check the price on Amazon 
+About $200 list (battery or wired) · Google Home Premium about $10/month or $100/year 
+Nest costs more up front but includes a few hours of free event video and free person and package alerts, so it works with no monthly fee. The paid plan stretches history to 30 days for every Nest camera in the home. With existing doorbell wiring, the wired model is the same price, sharper, and needs no charging. 
+Check Wi-Fi at the door first. Stand at the front door with a phone and load a video. If it stutters there, a doorbell camera will too. Moving the router or adding a Wi-Fi extender near the front of the house fixes more doorbell problems than any setting. 
+
+## A Lock That Opens With a Code 
+A keypad smart lock solves three problems: no fumbling for keys, no key under the mat, and a way for family or a carer to get in during an emergency. Each person gets their own code, which can be removed when a cleaner or carer changes. The keypad runs on batteries in the lock, so it still works if power or Wi-Fi goes out. 
+Two rules matter more than brand. Buy the Wi-Fi model — Bluetooth-only works only when a phone is nearby, so no letting family in from across town. Prefer real push buttons over a touchscreen if hands are stiff or eyesight is poor; buttons can be felt. Two good options: Best Push-Button Value 
+
+### Schlage Arrive 
+Check the price on Amazon 
+About $199 · Built-in Wi-Fi, push-button keypad, backup key 
+Schlage’s Arrive keeps it simple: physical buttons, Wi-Fi built in, a backup key in the box, and no subscription needed to manage codes in the app. The touchscreen Schlage Encode (about $299) adds features most parents will never use. Also Good 
+
+### Yale Assure Lock 2 Keypad with Wi-Fi 
+Check the price on Amazon 
+About $260 with Wi-Fi · About $170 Bluetooth-only — skip that one 
+Yale’s push-button model is slim and straightforward. The trap is the cheaper Bluetooth version sitting next to it in search results: it looks identical and cannot be reached from your home. Confirm “Wi-Fi” on the box before you pay. 
+Check the door first: the deadbolt should turn smoothly and the door close without pushing or lifting. If it sticks now, a smart lock will stick too. Renters need the landlord’s permission before changing a lock. 
+
+## Set It Up in the Right Order 
+- Walk the night path together — bedroom, hallway, bathroom — and plug in motion night lights where the path is darkest. Test it that night, not just in daylight. 
+- Check the Wi-Fi at the front door with a phone before buying a doorbell. If video will not load standing at the door, fix the Wi-Fi first or the doorbell will disappoint. 
+- Install the doorbell and put the app on both phones — your parent’s and yours. Ring it, answer it, and talk through it together before you leave. 
+- Fit the smart lock, or book a locksmith if the door needs work. A lock that sticks or needs the door pushed hard to close will cause trouble no matter how smart it is. 
+- Give each person their own code — parent, family, cleaner, carer — so you can remove one code later without changing everyone’s. Keep a physical backup key with someone trusted. 
+- Turn on two-step verification on the doorbell and lock accounts, and write the account details in the password book. These accounts can see the front door and open it, so protect them like a house key. Our smartphone setup guide covers password habits. 
+- Practice the three things that matter: answering the doorbell, locking up at night, and getting in with the code. Then leave a one-page card by the door with those steps in big print. 
+
+## What This Does Not Do 
+Be honest about the limits. A doorbell camera does not call for help after a fall — that is what a medical alert system or our fall detection comparison covers. A smart lock does not make a weak door strong, and night lights do not replace grab bars or a clear hallway. Every app device depends on Wi-Fi and on someone keeping batteries charged. This setup removes daily friction and doorstep worry; it is not a safety guarantee. 
+
+## The Bottom Line 
+For most families: plug-in motion night lights (about $20) this week, a Ring Battery Doorbell (about $100 list, often about $40 on sale, plus about $5 a month for saved video) or Nest Doorbell (about $200, free video for a few hours) next, and a push-button Wi-Fi smart lock — Schlage Arrive (about $199) or Yale Assure Lock 2 Wi-Fi (about $260) — once the first two feel normal. Agree on privacy and codes, practice before you leave, and add nothing else until these three are boring — a home that quietly helps, without a call to tech support. 
+
+## Frequently Asked Questions 
+
+### What is the best first smart home device for an older parent? 
+Plug-in motion night lights along the bedroom-to-bathroom path. They cost about $20 for a two-pack, need no app, no Wi-Fi, and no charging, and they work the first night. 
+
+### Does a video doorbell need a monthly plan? 
+Ring works without a plan for live view, but saved video you can review later needs Ring Protect Solo at about $5 a month. Nest doorbells include a few hours of free event video, and Google Home Premium Standard at about $10 a month extends that to 30 days. 
+
+### Can family unlock a smart lock from their own home? 
+Yes, if you buy the Wi-Fi model. A Bluetooth-only lock only works when a phone is nearby. Check the box carefully, because the same lock is often sold both ways. 
+
+### What happens to a smart lock when the power or Wi-Fi goes out? 
+The keypad still works, because smart locks run on batteries in the lock itself. Keep a physical backup key with a trusted person anyway, and change the batteries when the lock warns you. 
+
+## Keep Reading 
+- Best Medical Alert Systems for Seniors Living Alone 
+- Fall Detection Devices Compared: Watches, Pendants & No-Wearable Sensors 
+- How to Set Up a Smartphone for Your Parent
 
 ---
 
